@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "bradlc.vscode-tailwindcss",
+        "Supabase.supabase",
+        "ms-vscode.vscode-typescript-next"
+    ]
+}
